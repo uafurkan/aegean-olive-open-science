@@ -1,0 +1,78 @@
+{
+  "generated_utc": "2026-12-15T21:14:38.845308+00:00",
+  "start_date": "2006-01-01",
+  "end_date": "2025-12-31",
+  "model": "era5_land",
+  "corridors": [
+    {
+      "id": "edremit",
+      "name": "Edremit (Balıkesir)",
+      "province": "Balıkesir",
+      "region_note": "Northern Aegean Gulf corridor (Ayvalık cultivar zone)",
+      "latitude": 39.5961,
+      "longitude": 27.0244,
+      "file": "era5_land_edremit_2006-01-01_2025-12-31.json",
+      "sha256": "a91338e3dde5b63556bc041be8a00dc01eb67d9f2debbd9d67eefbcfa331cdc6",
+      "grid_latitude": 39.600006,
+      "grid_longitude": 27.0,
+      "grid_elevation_m": 34.0,
+      "n_hours": 175320
+    },
+    {
+      "id": "ayvalik",
+      "name": "Ayvalık (Balıkesir)",
+      "province": "Balıkesir",
+      "region_note": "Coastal Northern Aegean olive plain",
+      "latitude": 39.3193,
+      "longitude": 26.6934,
+      "file": "era5_land_ayvalik_2006-01-01_2025-12-31.json",
+      "sha256": "940bb472426a4cc54c043265d182ac7d1646fb2c1c505169375ed5c2bfdd4d66",
+      "grid_latitude": 39.300003,
+      "grid_longitude": 26.699997,
+      "grid_elevation_m": 7.0,
+      "n_hours": 175320
+    },
+    {
+      "id": "kemalpasa",
+      "name": "Kemalpaşa–Bornova (İzmir)",
+      "province": "İzmir",
+      "region_note": "Central Aegean / İzmir research & Memecik-Domat belt",
+      "latitude": 38.4262,
+      "longitude": 27.4167,
+      "file": "era5_land_kemalpasa_2006-01-01_2025-12-31.json",
+      "sha256": "98acdf999fef8fbb194098742aa2cbfd1c7c342272781958e8e28047f779b06b",
+      "grid_latitude": 38.40001,
+      "grid_longitude": 27.40001,
+      "grid_elevation_m": 211.0,
+      "n_hours": 175320
+    },
+    {
+      "id": "aydin",
+      "name": "Aydın (Büyük Menderes)",
+      "province": "Aydın",
+      "region_note": "Inland Southern-Central Aegean valley (Memecik belt)",
+      "latitude": 37.8444,
+      "longitude": 27.8458,
+      "file": "era5_land_aydin_2006-01-01_2025-12-31.json",
+      "sha256": "ce909609e6d1ebed0fa1fc507fea47e5527b32564613ab34f15bbd54d4f6f96d",
+      "grid_latitude": 37.800003,
+      "grid_longitude": 27.800003,
+      "grid_elevation_m": 75.0,
+      "n_hours": 175320
+    },
+    {
+      "id": "milas",
+      "name": "Milas (Muğla)",
+      "province": "Muğla",
+      "region_note": "Southern Aegean Memecik corridor",
+      "latitude": 37.3167,
+      "longitude": 27.7833,
+      "file": "era5_land_milas_2006-01-01_2025-12-31.json",
+      "sha256": "9424aedb6e0eb73e8ae48108c3035a0d77cbbfd01c38dbc664d25d88a3bfa2cd",
+      "grid_latitude": 37.300003,
+      "grid_longitude": 27.800003,
+      "grid_elevation_m": 57.0,
+      "n_hours": 175320
+    }
+  ]
+}

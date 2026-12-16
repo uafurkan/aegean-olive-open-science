@@ -1,0 +1,10 @@
+.DS_Store
+**/.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+*.log
+*.tmp
+module1_biosecurity_phenology/data/raw/*.tmp.json

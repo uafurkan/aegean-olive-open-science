@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="342" viewBox="0 0 1040 342" role="img" aria-label="Bactrocera oleae 20-Year Degree-Day Trends and Coastal-Inland Heat Paradox">
+  <defs>
+    <style>
+      .serif { font-family: 'Playfair Display', Georgia, serif; }
+      .sans  { font-family: 'Instrument Sans', -apple-system, BlinkMacSystemFont, sans-serif; }
+      .mono  { font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; }
+      .halo-land { paint-order: stroke; stroke: #F4EFE4; stroke-width: 3.4px; stroke-linejoin: round; }
+      .halo-sea  { paint-order: stroke; stroke: #D8E4E0; stroke-width: 3.4px; stroke-linejoin: round; }
+      .halo-card { paint-order: stroke; stroke: #FAFAF7; stroke-width: 3.0px; stroke-linejoin: round; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="1040" height="342" fill="#FAFAF7" />
+  <text x="66" y="20" class="sans" font-size="13.3" font-weight="700" fill="#2C2420">A. Annual Degree-Days &amp; OLS Trends (2006–2025)</text>
+  <rect x="66" y="34" width="360" height="252" fill="#FAFAF7" stroke="#DDD5C5" stroke-width="1" />
+  <line x1="66" y1="286.0" x2="426" y2="286.0" stroke="#EAE3D6" stroke-width="1" />
+  <line x1="62" y1="286.0" x2="66" y2="286.0" stroke="#5E5544" stroke-width="0.9" />
+  <text x="58" y="289.5" class="mono" font-size="10.5" text-anchor="end" fill="#5E5544">2,400</text>
+  <line x1="66" y1="231.5" x2="426" y2="231.5" stroke="#EAE3D6" stroke-width="1" />
+  <line x1="62" y1="231.5" x2="66" y2="231.5" stroke="#5E5544" stroke-width="0.9" />
+  <text x="58" y="235.0" class="mono" font-size="10.5" text-anchor="end" fill="#5E5544">2,800</text>
+  <line x1="66" y1="177.0" x2="426" y2="177.0" stroke="#EAE3D6" stroke-width="1" />
+  <line x1="62" y1="177.0" x2="66" y2="177.0" stroke="#5E5544" stroke-width="0.9" />
+  <text x="58" y="180.5" class="mono" font-size="10.5" text-anchor="end" fill="#5E5544">3,200</text>
+  <line x1="66" y1="122.5" x2="426" y2="122.5" stroke="#EAE3D6" stroke-width="1" />
+  <line x1="62" y1="122.5" x2="66" y2="122.5" stroke="#5E5544" stroke-width="0.9" />
+  <text x="58" y="126.0" class="mono" font-size="10.5" text-anchor="end" fill="#5E5544">3,600</text>
+  <line x1="66" y1="68.1" x2="426" y2="68.1" stroke="#EAE3D6" stroke-width="1" />
+  <line x1="62" y1="68.1" x2="66" y2="68.1" stroke="#5E5544" stroke-width="0.9" />
+  <text x="58" y="71.6" class="mono" font-size="10.5" text-anchor="end" fill="#5E5544">4,000</text>
+  <line x1="160.7" y1="35" x2="160.7" y2="285" stroke="#CFC5B2" stroke-width="0.9" stroke-dasharray="2.5,3" />
+  <text x="164.7" y="278.0" class="mono" font-size="8.5" text-anchor="start" fill="#7C7162">2011 trough</text>
+  <line x1="407.1" y1="35" x2="407.1" y2="285" stroke="#CFC5B2" stroke-width="0.9" stroke-dasharray="2.5,3" />
+  <text x="404.1" y="48.0" class="mono" font-size="8.5" text-anchor="end" fill="#7C7162">2024 peak</text>
+  <line x1="66.0" y1="286" x2="66.0" y2="291" stroke="#5E5544" stroke-width="1" />
+  <text x="66.0" y="303" class="mono" font-size="10.3" text-anchor="middle" fill="#5E5544">2006</text>
+  <line x1="141.8" y1="286" x2="141.8" y2="291" stroke="#5E5544" stroke-width="1" />
+  <text x="141.8" y="303" class="mono" font-size="10.3" text-anchor="middle" fill="#5E5544">2010</text>
+  <line x1="217.6" y1="286" x2="217.6" y2="291" stroke="#5E5544" stroke-width="1" />
+  <text x="217.6" y="303" class="mono" font-size="10.3" text-anchor="middle" fill="#5E5544">2014</text>
+  <line x1="293.4" y1="286" x2="293.4" y2="291" stroke="#5E5544" stroke-width="1" />
+  <text x="293.4" y="303" class="mono" font-size="10.3" text-anchor="middle" fill="#5E5544">2018</text>
+  <line x1="369.2" y1="286" x2="369.2" y2="291" stroke="#5E5544" stroke-width="1" />
+  <text x="369.2" y="303" class="mono" font-size="10.3" text-anchor="middle" fill="#5E5544">2022</text>
+  <line x1="426.0" y1="286" x2="426.0" y2="291" stroke="#5E5544" stroke-width="1" />
+  <text x="426.0" y="303" class="mono" font-size="10.3" text-anchor="middle" fill="#5E5544">2025</text>
+  <line x1="66" y1="34" x2="66" y2="286" stroke="#2C2420" stroke-width="1.15" />
+  <line x1="66" y1="286" x2="426" y2="286" stroke="#2C2420" stroke-width="1.15" />
+  <text x="18" y="160.0" class="sans" font-size="11.3" font-weight="600" text-anchor="middle" fill="#5E5544" transform="rotate(-90 18 160.0)">Cumulative Degree-Days (DD / yr)</text>
+  <polygon points="66.0,138.0 84.9,136.3 103.9,134.6 122.8,132.8 141.8,130.9 160.7,129.0 179.7,127.0 198.6,124.8 217.6,122.4 236.5,119.8 255.5,117.0 274.4,114.0 293.4,110.7 312.3,107.3 331.3,103.7 350.2,100.0 369.2,96.2 388.1,92.4 407.1,88.5 426.0,84.6 426.0,114.4 407.1,116.1 388.1,117.8 369.2,119.6 350.2,121.5 331.3,123.4 312.3,125.4 293.4,127.6 274.4,130.0 255.5,132.6 236.5,135.4 217.6,138.4 198.6,141.7 179.7,145.1 160.7,148.7 141.8,152.4 122.8,156.1 103.9,160.0 84.9,163.9 66.0,167.8" fill="#B68A35" fill-opacity="0.13" />
+  <polygon points="66.0,210.0 84.9,209.2 103.9,208.3 122.8,207.4 141.8,206.4 160.7,205.3 179.7,204.1 198.6,202.7 217.6,201.2 236.5,199.4 255.5,197.3 274.4,195.0 293.4,192.4 312.3,189.7 331.3,186.8 350.2,183.8 369.2,180.7 388.1,177.5 407.1,174.2 426.0,170.9 426.0,203.7 407.1,204.6 388.1,205.4 369.2,206.3 350.2,207.3 331.3,208.4 312.3,209.6 293.4,211.0 274.4,212.6 255.5,214.4 236.5,216.5 217.6,218.8 198.6,221.3 179.7,224.0 160.7,226.9 141.8,230.0 122.8,233.1 103.9,236.3 84.9,239.6 66.0,242.9" fill="#3F6666" fill-opacity="0.13" />
+  <polyline fill="none" stroke="#3F6666" stroke-width="1.35" stroke-opacity="0.44" points="66.0,242.0 84.9,215.3 103.9,214.2 122.8,220.1 141.8,187.3 160.7,266.0 179.7,191.8 198.6,205.3 217.6,214.2 236.5,216.4 255.5,199.3 274.4,219.2 293.4,183.6 312.3,198.1 331.3,205.2 350.2,204.4 369.2,205.1 388.1,191.8 407.1,166.0 426.0,192.2" />
+  <line x1="66.0" y1="226.4" x2="426.0" y2="187.3" stroke="#3F6666" stroke-width="2.1" />
+  <circle cx="426.0" cy="187.3" r="3.2" fill="#3F6666" stroke="#FAFAF7" stroke-width="1.2" />
+  <polyline fill="none" stroke="#556B2F" stroke-width="1.35" stroke-opacity="0.44" points="66.0,220.3 84.9,194.6 103.9,191.1 122.8,192.9 141.8,159.9 160.7,232.8 179.7,169.4 198.6,180.3 217.6,181.0 236.5,185.3 255.5,174.5 274.4,192.1 293.4,155.1 312.3,171.5 331.3,177.9 350.2,179.8 369.2,184.2 388.1,153.9 407.1,132.5 426.0,161.0" />
+  <line x1="66.0" y1="202.5" x2="426.0" y2="156.5" stroke="#556B2F" stroke-width="2.1" />
+  <circle cx="426.0" cy="156.5" r="3.2" fill="#556B2F" stroke="#FAFAF7" stroke-width="1.2" />
+  <polyline fill="none" stroke="#5E5544" stroke-width="1.35" stroke-opacity="0.44" points="66.0,210.7 84.9,186.6 103.9,187.4 122.8,198.0 141.8,163.3 160.7,236.7 179.7,169.4 198.6,187.8 217.6,193.5 236.5,189.9 255.5,172.6 274.4,194.0 293.4,154.4 312.3,171.4 331.3,179.1 350.2,178.0 369.2,176.0 388.1,163.6 407.1,138.5 426.0,164.9" />
+  <line x1="66.0" y1="201.2" x2="426.0" y2="160.4" stroke="#5E5544" stroke-width="2.1" />
+  <circle cx="426.0" cy="160.4" r="3.2" fill="#5E5544" stroke="#FAFAF7" stroke-width="1.2" />
+  <polyline fill="none" stroke="#B68A35" stroke-width="1.35" stroke-opacity="0.44" points="66.0,159.2 84.9,132.7 103.9,131.7 122.8,149.3 141.8,120.2 160.7,177.3 179.7,125.4 198.6,145.7 217.6,140.2 236.5,133.8 255.5,120.1 274.4,137.2 293.4,97.0 312.3,114.2 331.3,117.5 350.2,121.0 369.2,118.2 388.1,109.1 407.1,71.5 426.0,102.3" />
+  <line x1="66.0" y1="152.9" x2="426.0" y2="99.5" stroke="#B68A35" stroke-width="2.1" />
+  <circle cx="426.0" cy="99.5" r="3.2" fill="#B68A35" stroke="#FAFAF7" stroke-width="1.2" />
+  <polyline fill="none" stroke="#9A442E" stroke-width="1.35" stroke-opacity="0.44" points="66.0,137.9 84.9,114.0 103.9,107.9 122.8,117.3 141.8,83.7 160.7,151.2 179.7,107.8 198.6,114.3 217.6,121.1 236.5,117.4 255.5,99.4 274.4,116.6 293.4,78.4 312.3,92.7 331.3,102.2 350.2,92.0 369.2,99.0 388.1,96.4 407.1,58.1 426.0,96.6" />
+  <line x1="66.0" y1="125.3" x2="426.0" y2="85.1" stroke="#9A442E" stroke-width="2.1" />
+  <circle cx="426.0" cy="85.1" r="3.2" fill="#9A442E" stroke="#FAFAF7" stroke-width="1.2" />
+  <text x="74" y="48" class="sans" font-size="8.7" fill="#7C7162">Bold = OLS · faint = annual · 95% CI: Aydın &amp; Edremit</text>
+  <line x1="428" y1="85.1" x2="432" y2="80.6" stroke="#9A442E" stroke-width="0.8" stroke-opacity="0.65" />
+  <text x="434" y="79.6" class="sans" font-size="10.5" font-weight="700" fill="#9A442E">Milas</text>
+  <text x="434" y="91.2" class="mono" font-size="8.9" fill="#5E5544">+155 DD/dec</text>
+  <line x1="428" y1="99.5" x2="432" y2="104.0" stroke="#B68A35" stroke-width="0.8" stroke-opacity="0.65" />
+  <text x="434" y="103.0" class="sans" font-size="10.5" font-weight="700" fill="#B68A35">Aydın</text>
+  <text x="434" y="114.6" class="mono" font-size="8.9" fill="#5E5544">+206 DD/dec</text>
+  <line x1="428" y1="156.5" x2="432" y2="144.8" stroke="#556B2F" stroke-width="0.8" stroke-opacity="0.65" />
+  <text x="434" y="143.8" class="sans" font-size="10.5" font-weight="700" fill="#556B2F">Ayvalık</text>
+  <text x="434" y="155.4" class="mono" font-size="8.9" fill="#5E5544">+178 DD/dec</text>
+  <line x1="428" y1="160.4" x2="432" y2="168.2" stroke="#5E5544" stroke-width="0.8" stroke-opacity="0.65" />
+  <text x="434" y="167.2" class="sans" font-size="10.5" font-weight="700" fill="#5E5544">Kemalpaşa</text>
+  <text x="434" y="178.8" class="mono" font-size="8.9" fill="#5E5544">+157 DD/dec</text>
+  <line x1="428" y1="187.3" x2="432" y2="191.2" stroke="#3F6666" stroke-width="0.8" stroke-opacity="0.65" />
+  <text x="434" y="190.2" class="sans" font-size="10.5" font-weight="700" fill="#3F6666">Edremit</text>
+  <text x="434" y="201.8" class="mono" font-size="8.9" fill="#5E5544">+151 DD/dec</text>
+  <text x="562" y="20" class="sans" font-size="13.3" font-weight="700" fill="#2C2420">B. Summer Heat-Suppression Drop (Horiz ○ ◀ Strict &gt;30°C ●)</text>
+  <rect x="688" y="34" width="336" height="252" fill="#FAFAF7" stroke="#DDD5C5" stroke-width="1" />
+  <line x1="709.7" y1="34" x2="709.7" y2="286" stroke="#EAE3D6" stroke-width="1" />
+  <line x1="709.7" y1="286" x2="709.7" y2="291" stroke="#5E5544" stroke-width="1" />
+  <text x="709.7" y="303" class="mono" font-size="10.3" text-anchor="middle" fill="#5E5544">6.0</text>
+  <line x1="781.9" y1="34" x2="781.9" y2="286" stroke="#EAE3D6" stroke-width="1" />
+  <line x1="781.9" y1="286" x2="781.9" y2="291" stroke="#5E5544" stroke-width="1" />
+  <text x="781.9" y="303" class="mono" font-size="10.3" text-anchor="middle" fill="#5E5544">7.0</text>
+  <line x1="854.2" y1="34" x2="854.2" y2="286" stroke="#EAE3D6" stroke-width="1" />
+  <line x1="854.2" y1="286" x2="854.2" y2="291" stroke="#5E5544" stroke-width="1" />
+  <text x="854.2" y="303" class="mono" font-size="10.3" text-anchor="middle" fill="#5E5544">8.0</text>
+  <line x1="926.5" y1="34" x2="926.5" y2="286" stroke="#EAE3D6" stroke-width="1" />
+  <line x1="926.5" y1="286" x2="926.5" y2="291" stroke="#5E5544" stroke-width="1" />
+  <text x="926.5" y="303" class="mono" font-size="10.3" text-anchor="middle" fill="#5E5544">9.0</text>
+  <line x1="998.7" y1="34" x2="998.7" y2="286" stroke="#EAE3D6" stroke-width="1" />
+  <line x1="998.7" y1="286" x2="998.7" y2="291" stroke="#5E5544" stroke-width="1" />
+  <text x="998.7" y="303" class="mono" font-size="10.3" text-anchor="middle" fill="#5E5544">10.0</text>
+  <line x1="688" y1="286" x2="1024" y2="286" stroke="#2C2420" stroke-width="1.15" />
+  <text x="856.0" y="319" class="sans" font-size="10.7" font-weight="600" text-anchor="middle" fill="#5E5544">Mean Theoretical Generations / Year (CDD ÷ 379.02 DD)</text>
+  <text x="678" y="56.2" class="serif" font-size="12.6" font-weight="600" text-anchor="end" fill="#2C2420">Edremit</text>
+  <text x="678" y="69.7" class="mono" font-size="9.2" font-weight="500" text-anchor="end" fill="#9E7428">43.4 h/yr &gt;35°C</text>
+  <line x1="771.3" y1="59.2" x2="838.8" y2="59.2" stroke="#3F6666" stroke-width="4.2" stroke-opacity="0.32" stroke-linecap="round" />
+  <polygon points="772.8,59.2 779.3,55.0 779.3,63.4" fill="#3F6666" fill-opacity="0.88" />
+  <text x="805.1" y="49.2" class="mono" font-size="9.2" font-weight="600" text-anchor="middle" fill="#3F6666">−1.10 gen</text>
+  <circle cx="844.8" cy="59.2" r="5.3" fill="#FAFAF7" stroke="#3F6666" stroke-width="2.2" />
+  <text x="853.3" y="62.6" class="mono" font-size="9.9" fill="#5E5544">7.87</text>
+  <circle cx="765.3" cy="59.2" r="6.0" fill="#3F6666" stroke="#FAFAF7" stroke-width="1.6" />
+  <text x="755.8" y="62.6" class="mono" font-size="10.1" font-weight="600" text-anchor="end" fill="#2C2420">6.77</text>
+  <rect x="562" y="87.4" width="461" height="44.4" rx="3" fill="#EEF2E6" />
+  <text x="678" y="106.6" class="serif" font-size="12.6" font-weight="600" text-anchor="end" fill="#2C2420">Ayvalık</text>
+  <text x="678" y="120.1" class="mono" font-size="9.2" font-weight="500" text-anchor="end" fill="#556B2F">0.6 h/yr &gt;35°C</text>
+  <line x1="855.1" y1="109.6" x2="876.4" y2="109.6" stroke="#556B2F" stroke-width="4.2" stroke-opacity="0.32" stroke-linecap="round" />
+  <polygon points="856.6,109.6 863.1,105.4 863.1,113.8" fill="#556B2F" fill-opacity="0.88" />
+  <text x="865.8" y="99.6" class="mono" font-size="9.2" font-weight="600" text-anchor="middle" fill="#2F4723">−0.46</text>
+  <circle cx="882.4" cy="109.6" r="5.3" fill="#FAFAF7" stroke="#556B2F" stroke-width="2.2" />
+  <text x="890.9" y="113.0" class="mono" font-size="9.9" fill="#5E5544">8.39</text>
+  <circle cx="849.1" cy="109.6" r="6.0" fill="#556B2F" stroke="#FAFAF7" stroke-width="1.6" />
+  <text x="839.1" y="113.0" class="mono" font-size="10.6" font-weight="700" text-anchor="end" fill="#2F4723">7.93</text>
+  <rect x="742.5" y="102.6" width="57.5" height="14" rx="2.5" fill="#556B2F" />
+  <text x="771.3" y="112.6" class="mono" font-size="7.9" font-weight="600" text-anchor="middle" fill="#FAFAF7">HIGHEST</text>
+  <text x="678" y="157.0" class="serif" font-size="12.6" font-weight="600" text-anchor="end" fill="#2C2420">Kemalpaşa</text>
+  <text x="678" y="170.5" class="mono" font-size="9.2" font-weight="500" text-anchor="end" fill="#9A442E">234.2 h/yr &gt;35°C</text>
+  <line x1="744.6" y1="160.0" x2="874.9" y2="160.0" stroke="#5E5544" stroke-width="4.2" stroke-opacity="0.32" stroke-linecap="round" />
+  <polygon points="746.1,160.0 752.6,155.8 752.6,164.2" fill="#5E5544" fill-opacity="0.88" />
+  <text x="809.8" y="150.0" class="mono" font-size="9.2" font-weight="600" text-anchor="middle" fill="#5E5544">−1.97 gen</text>
+  <circle cx="880.9" cy="160.0" r="5.3" fill="#FAFAF7" stroke="#5E5544" stroke-width="2.2" />
+  <text x="889.4" y="163.4" class="mono" font-size="9.9" fill="#5E5544">8.37</text>
+  <circle cx="738.6" cy="160.0" r="6.0" fill="#5E5544" stroke="#FAFAF7" stroke-width="1.6" />
+  <text x="729.1" y="163.4" class="mono" font-size="10.1" font-weight="600" text-anchor="end" fill="#2C2420">6.40</text>
+  <text x="678" y="207.4" class="serif" font-size="12.6" font-weight="600" text-anchor="end" fill="#2C2420">Aydın</text>
+  <text x="678" y="220.9" class="mono" font-size="9.2" font-weight="500" text-anchor="end" fill="#9A442E">464.2 h/yr &gt;35°C</text>
+  <line x1="766.3" y1="210.4" x2="951.5" y2="210.4" stroke="#B68A35" stroke-width="4.2" stroke-opacity="0.32" stroke-linecap="round" />
+  <polygon points="767.8,210.4 774.3,206.2 774.3,214.6" fill="#B68A35" fill-opacity="0.88" />
+  <text x="858.9" y="200.4" class="mono" font-size="9.2" font-weight="600" text-anchor="middle" fill="#B68A35">−2.73 gen</text>
+  <circle cx="957.5" cy="210.4" r="5.3" fill="#FAFAF7" stroke="#B68A35" stroke-width="2.2" />
+  <text x="966.0" y="213.8" class="mono" font-size="9.9" fill="#5E5544">9.43</text>
+  <circle cx="760.3" cy="210.4" r="6.0" fill="#B68A35" stroke="#FAFAF7" stroke-width="1.6" />
+  <text x="750.8" y="213.8" class="mono" font-size="10.1" font-weight="600" text-anchor="end" fill="#2C2420">6.70</text>
+  <text x="678" y="257.8" class="serif" font-size="12.6" font-weight="600" text-anchor="end" fill="#2C2420">Milas</text>
+  <text x="678" y="271.3" class="mono" font-size="9.2" font-weight="500" text-anchor="end" fill="#9A442E">451.8 h/yr &gt;35°C</text>
+  <line x1="793.0" y1="260.8" x2="980.4" y2="260.8" stroke="#9A442E" stroke-width="4.2" stroke-opacity="0.32" stroke-linecap="round" />
+  <polygon points="794.5,260.8 801.0,256.6 801.0,265.0" fill="#9A442E" fill-opacity="0.88" />
+  <text x="886.7" y="250.8" class="mono" font-size="9.2" font-weight="600" text-anchor="middle" fill="#9A442E">−2.76 gen</text>
+  <circle cx="986.4" cy="260.8" r="5.3" fill="#FAFAF7" stroke="#9A442E" stroke-width="2.2" />
+  <text x="994.9" y="264.2" class="mono" font-size="9.9" fill="#5E5544">9.83</text>
+  <circle cx="787.0" cy="260.8" r="6.0" fill="#9A442E" stroke="#FAFAF7" stroke-width="1.6" />
+  <text x="777.5" y="264.2" class="mono" font-size="10.1" font-weight="600" text-anchor="end" fill="#2C2420">7.07</text>
+</svg>

@@ -1,0 +1,9 @@
+Open-Source Typography Attribution (SIL Open Font License 1.1)
+
+The typography bundled in this directory is strictly open-source (SIL OFL 1.1) via Google Fonts:
+- Playfair Display & Playfair Display Italic (Claus Eggers Sørensen)
+- Newsreader & Newsreader Italic (Production Type)
+- Instrument Sans (Rodrigo Fuenzalida & Jordan Egstad)
+- IBM Plex Mono Regular & Medium (IBM Corp.)
+
+Full SIL OFL 1.1 license: https://openfontlicense.org/

@@ -1,0 +1,130 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OMWW Phenolic Valorization & Bioprotection Study Record",
+  "description": "Strict schema for PRISMA-aligned open meta-dataset of olive mill wastewater treatment, phenolic recovery, and circular olive bioprotection studies.",
+  "type": "object",
+  "required": [
+    "record_id",
+    "doi",
+    "openalex_id",
+    "publication_year",
+    "first_author",
+    "title",
+    "journal",
+    "is_open_access",
+    "cited_by_count",
+    "search_track",
+    "screening_status",
+    "extraction_status"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string",
+      "pattern": "^OMWW-[0-9]{4}$"
+    },
+    "doi": {
+      "type": "string",
+      "pattern": "^10\\.[0-9]{4,9}/[-._;()/:A-Za-z0-9]+$"
+    },
+    "openalex_id": {
+      "type": "string",
+      "pattern": "^https://openalex\\.org/W[0-9]+$"
+    },
+    "publication_year": {
+      "type": "integer",
+      "minimum": 2010,
+      "maximum": 2026
+    },
+    "first_author": {
+      "type": "string",
+      "minLength": 2
+    },
+    "country_code": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 5
+    },
+    "journal": {
+      "type": "string"
+    },
+    "is_open_access": {
+      "type": "boolean"
+    },
+    "cited_by_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "search_track": {
+      "type": "string",
+      "enum": [
+        "omww_phenolic_recovery",
+        "omww_xylella_biocontrol",
+        "omww_bactrocera_biocontrol"
+      ]
+    },
+    "screening_status": {
+      "type": "string",
+      "enum": [
+        "seed_title_abstract_screen",
+        "included_primary",
+        "included_review_snowball",
+        "excluded"
+      ]
+    },
+    "extraction_status": {
+      "type": "string",
+      "enum": [
+        "PENDING_FULLTEXT_EXTRACTION",
+        "EXTRACTED_SINGLE_REVIEWER",
+        "VERIFIED_DOUBLE_EXTRACTION"
+      ]
+    },
+    "mill_type": {
+      "type": "string",
+      "enum": ["PENDING_FULLTEXT_EXTRACTION", "2-phase", "3-phase", "traditional", "mixed", "not_reported"]
+    },
+    "process_family": {
+      "type": "string",
+      "enum": [
+        "PENDING_FULLTEXT_EXTRACTION",
+        "membrane_filtration",
+        "adsorption_resin_biopolymer",
+        "advanced_oxidation_fenton_ozone",
+        "biological_enzymatic_fungal",
+        "anaerobic_digestion",
+        "phytoremediation",
+        "liquid_liquid_extraction",
+        "hybrid_biorefinery",
+        "bioprotection_bioassay"
+      ]
+    },
+    "scale": {
+      "type": "string",
+      "enum": ["PENDING_FULLTEXT_EXTRACTION", "lab", "pilot", "industrial", "not_reported"]
+    },
+    "raw_cod_mg_l": {
+      "type": ["number", "string"]
+    },
+    "raw_total_phenols_mg_l": {
+      "type": ["number", "string"]
+    },
+    "cod_removal_pct": {
+      "type": ["number", "string"]
+    },
+    "phenol_recovery_or_removal_pct": {
+      "type": ["number", "string"]
+    },
+    "target_compound": {
+      "type": "string"
+    },
+    "biocontrol_target": {
+      "type": "string",
+      "enum": ["PENDING_FULLTEXT_EXTRACTION", "none", "Xylella_fastidiosa", "Bactrocera_oleae", "other_olive_pathogen"]
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}

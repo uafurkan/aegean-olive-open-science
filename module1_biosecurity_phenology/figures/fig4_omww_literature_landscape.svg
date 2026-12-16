@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="466" viewBox="0 0 1160 466" role="img" aria-label="Module II PRISMA Seed Corpus: 21 DOI-Verified Peer-Reviewed Studies (2014-2025)">
+  <defs>
+    <style>
+      .serif { font-family: 'Playfair Display', Georgia, serif; }
+      .sans  { font-family: 'Instrument Sans', -apple-system, BlinkMacSystemFont, sans-serif; }
+      .mono  { font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; }
+      .halo-land { paint-order: stroke; stroke: #F4EFE4; stroke-width: 3.4px; stroke-linejoin: round; }
+      .halo-sea  { paint-order: stroke; stroke: #D8E4E0; stroke-width: 3.4px; stroke-linejoin: round; }
+      .halo-card { paint-order: stroke; stroke: #FAFAF7; stroke-width: 3.0px; stroke-linejoin: round; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="1160" height="466" fill="#F3EEE4" />
+  <rect x="36" y="16" width="1088" height="2" fill="#556B2F" />
+  <line x1="36" y1="21" x2="1124" y2="21" stroke="#DDD5C5" stroke-width="0.8" />
+  <text x="36" y="44" class="mono" font-size="9.2" font-weight="500" letter-spacing="1.4" fill="#3F6666">PLATE V · MODULE II PRISMA LITERATURE LANDSCAPE</text>
+  <text x="36" y="71" class="serif" font-style="italic" font-size="22.5" font-weight="500" fill="#2C2420">OMWW Phenolic Valorization vs. Olive Bioprotection: Citation &amp; Research-Gap Map</text>
+  <text x="36" y="90" class="sans" font-size="11" fill="#5E5544">21 DOI-verified peer-reviewed articles harvested via OpenAlex (CC0) · 19/21 Open Access · Pure log₁₀ citation scale with collision-free swarm</text>
+  <rect x="82" y="122" width="744" height="266" fill="#FAFAF7" stroke="#DDD5C5" stroke-width="1" />
+  <rect x="472.6" y="123" width="352.4" height="264" fill="#F6EEDB" fill-opacity="0.68" />
+  <text x="649.3" y="138" class="mono" font-size="8.0" font-weight="600" text-anchor="middle" fill="#8C6723">EMERGING BIOPROTECTION FRONTIER (2020–2025)</text>
+  <line x1="82" y1="388.0" x2="826" y2="388.0" stroke="#EAE3D6" stroke-width="1" />
+  <line x1="78" y1="388.0" x2="82" y2="388.0" stroke="#5E5544" stroke-width="0.9" />
+  <text x="74" y="391.5" class="mono" font-size="8.9" text-anchor="end" fill="#5E5544">10</text>
+  <line x1="82" y1="340.9" x2="826" y2="340.9" stroke="#EAE3D6" stroke-width="1" />
+  <line x1="78" y1="340.9" x2="82" y2="340.9" stroke="#5E5544" stroke-width="0.9" />
+  <text x="74" y="344.4" class="mono" font-size="8.9" text-anchor="end" fill="#5E5544">20</text>
+  <line x1="82" y1="278.6" x2="826" y2="278.6" stroke="#EAE3D6" stroke-width="1" />
+  <line x1="78" y1="278.6" x2="82" y2="278.6" stroke="#5E5544" stroke-width="0.9" />
+  <text x="74" y="282.1" class="mono" font-size="8.9" text-anchor="end" fill="#5E5544">50</text>
+  <line x1="82" y1="231.4" x2="826" y2="231.4" stroke="#EAE3D6" stroke-width="1" />
+  <line x1="78" y1="231.4" x2="82" y2="231.4" stroke="#5E5544" stroke-width="0.9" />
+  <text x="74" y="234.9" class="mono" font-size="8.9" text-anchor="end" fill="#5E5544">100</text>
+  <line x1="82" y1="184.3" x2="826" y2="184.3" stroke="#EAE3D6" stroke-width="1" />
+  <line x1="78" y1="184.3" x2="82" y2="184.3" stroke="#5E5544" stroke-width="0.9" />
+  <text x="74" y="187.8" class="mono" font-size="8.9" text-anchor="end" fill="#5E5544">200</text>
+  <line x1="82" y1="122.0" x2="826" y2="122.0" stroke="#EAE3D6" stroke-width="1" />
+  <line x1="78" y1="122.0" x2="82" y2="122.0" stroke="#5E5544" stroke-width="0.9" />
+  <text x="74" y="125.5" class="mono" font-size="8.9" text-anchor="end" fill="#5E5544">500</text>
+  <line x1="125.4" y1="388" x2="125.4" y2="393" stroke="#5E5544" stroke-width="1" />
+  <text x="125.4" y="406" class="mono" font-size="8.9" text-anchor="middle" fill="#5E5544">2014</text>
+  <line x1="187.4" y1="388" x2="187.4" y2="393" stroke="#5E5544" stroke-width="1" />
+  <text x="187.4" y="406" class="mono" font-size="8.9" text-anchor="middle" fill="#5E5544">2015</text>
+  <line x1="249.4" y1="388" x2="249.4" y2="393" stroke="#5E5544" stroke-width="1" />
+  <text x="249.4" y="406" class="mono" font-size="8.9" text-anchor="middle" fill="#5E5544">2016</text>
+  <line x1="311.4" y1="388" x2="311.4" y2="393" stroke="#5E5544" stroke-width="1" />
+  <text x="311.4" y="406" class="mono" font-size="8.9" text-anchor="middle" fill="#5E5544">2017</text>
+  <line x1="373.4" y1="388" x2="373.4" y2="393" stroke="#5E5544" stroke-width="1" />
+  <text x="373.4" y="406" class="mono" font-size="8.9" text-anchor="middle" fill="#5E5544">2018</text>
+  <line x1="435.4" y1="388" x2="435.4" y2="393" stroke="#5E5544" stroke-width="1" />
+  <text x="435.4" y="406" class="mono" font-size="8.9" text-anchor="middle" fill="#5E5544">2019</text>
+  <line x1="497.4" y1="388" x2="497.4" y2="393" stroke="#5E5544" stroke-width="1" />
+  <text x="497.4" y="406" class="mono" font-size="8.9" text-anchor="middle" fill="#5E5544">2020</text>
+  <line x1="559.4" y1="388" x2="559.4" y2="393" stroke="#5E5544" stroke-width="1" />
+  <text x="559.4" y="406" class="mono" font-size="8.9" text-anchor="middle" fill="#5E5544">2021</text>
+  <line x1="621.4" y1="388" x2="621.4" y2="393" stroke="#5E5544" stroke-width="1" />
+  <text x="621.4" y="406" class="mono" font-size="8.9" text-anchor="middle" fill="#5E5544">2022</text>
+  <line x1="683.4" y1="388" x2="683.4" y2="393" stroke="#5E5544" stroke-width="1" />
+  <text x="683.4" y="406" class="mono" font-size="8.9" text-anchor="middle" fill="#5E5544">2023</text>
+  <line x1="745.4" y1="388" x2="745.4" y2="393" stroke="#5E5544" stroke-width="1" />
+  <text x="745.4" y="406" class="mono" font-size="8.9" text-anchor="middle" fill="#5E5544">2024</text>
+  <line x1="807.4" y1="388" x2="807.4" y2="393" stroke="#5E5544" stroke-width="1" />
+  <text x="807.4" y="406" class="mono" font-size="8.9" text-anchor="middle" fill="#5E5544">2025</text>
+  <line x1="82" y1="122" x2="82" y2="388" stroke="#2C2420" stroke-width="1.15" />
+  <line x1="82" y1="388" x2="826" y2="388" stroke="#2C2420" stroke-width="1.15" />
+  <text x="24" y="255.0" class="sans" font-size="10.2" font-weight="600" text-anchor="middle" fill="#5E5544" transform="rotate(-90 24 255.0)">OpenAlex Citations (Log₁₀ Scale)</text>
+  <circle cx="125.4" cy="156.3" r="9.4" fill="none" stroke="#556B2F" stroke-width="1.0" stroke-opacity="0.45" />
+  <circle cx="125.4" cy="156.3" r="6.2" fill="#FAFAF7" stroke="#556B2F" stroke-width="2.2" />
+  <circle cx="125.4" cy="219.6" r="6.2" fill="#556B2F" fill-opacity="0.90" stroke="#FAFAF7" stroke-width="1.5" />
+  <circle cx="187.4" cy="205.7" r="6.2" fill="#556B2F" fill-opacity="0.90" stroke="#FAFAF7" stroke-width="1.5" />
+  <circle cx="168.4" cy="216.3" r="6.2" fill="#556B2F" fill-opacity="0.90" stroke="#FAFAF7" stroke-width="1.5" />
+  <circle cx="187.4" cy="261.8" r="9.4" fill="none" stroke="#B68A35" stroke-width="1.0" stroke-opacity="0.45" />
+  <circle cx="187.4" cy="261.8" r="6.2" fill="#B68A35" fill-opacity="0.90" stroke="#FAFAF7" stroke-width="1.5" />
+  <circle cx="311.4" cy="206.6" r="9.4" fill="none" stroke="#556B2F" stroke-width="1.0" stroke-opacity="0.45" />
+  <circle cx="311.4" cy="206.6" r="6.2" fill="#556B2F" fill-opacity="0.90" stroke="#FAFAF7" stroke-width="1.5" />
+  <circle cx="292.4" cy="209.0" r="6.2" fill="#556B2F" fill-opacity="0.90" stroke="#FAFAF7" stroke-width="1.5" />
+  <circle cx="311.4" cy="238.6" r="9.4" fill="none" stroke="#9A442E" stroke-width="1.0" stroke-opacity="0.45" />
+  <circle cx="311.4" cy="238.6" r="6.2" fill="#9A442E" fill-opacity="0.90" stroke="#FAFAF7" stroke-width="1.5" />
+  <circle cx="311.4" cy="293.7" r="6.2" fill="#FAFAF7" stroke="#9A442E" stroke-width="2.2" />
+  <circle cx="373.4" cy="253.8" r="6.2" fill="#556B2F" fill-opacity="0.90" stroke="#FAFAF7" stroke-width="1.5" />
+  <circle cx="373.4" cy="320.5" r="6.2" fill="#9A442E" fill-opacity="0.90" stroke="#FAFAF7" stroke-width="1.5" />
+  <circle cx="435.4" cy="209.5" r="6.2" fill="#556B2F" fill-opacity="0.90" stroke="#FAFAF7" stroke-width="1.5" />
+  <circle cx="497.4" cy="214.6" r="6.2" fill="#556B2F" fill-opacity="0.90" stroke="#FAFAF7" stroke-width="1.5" />
+  <circle cx="478.4" cy="214.6" r="6.2" fill="#556B2F" fill-opacity="0.90" stroke="#FAFAF7" stroke-width="1.5" />
+  <circle cx="516.4" cy="223.7" r="6.2" fill="#556B2F" fill-opacity="0.90" stroke="#FAFAF7" stroke-width="1.5" />
+  <circle cx="497.4" cy="292.1" r="6.2" fill="#B68A35" fill-opacity="0.90" stroke="#FAFAF7" stroke-width="1.5" />
+  <circle cx="478.4" cy="299.0" r="6.2" fill="#B68A35" fill-opacity="0.90" stroke="#FAFAF7" stroke-width="1.5" />
+  <circle cx="559.4" cy="217.9" r="9.4" fill="none" stroke="#B68A35" stroke-width="1.0" stroke-opacity="0.45" />
+  <circle cx="559.4" cy="217.9" r="6.2" fill="#B68A35" fill-opacity="0.90" stroke="#FAFAF7" stroke-width="1.5" />
+  <circle cx="540.4" cy="222.5" r="6.2" fill="#556B2F" fill-opacity="0.90" stroke="#FAFAF7" stroke-width="1.5" />
+  <circle cx="621.4" cy="344.4" r="9.4" fill="none" stroke="#B68A35" stroke-width="1.0" stroke-opacity="0.45" />
+  <circle cx="621.4" cy="344.4" r="6.2" fill="#B68A35" fill-opacity="0.90" stroke="#FAFAF7" stroke-width="1.5" />
+  <circle cx="745.4" cy="328.5" r="9.4" fill="none" stroke="#9A442E" stroke-width="1.0" stroke-opacity="0.45" />
+  <circle cx="745.4" cy="328.5" r="6.2" fill="#9A442E" fill-opacity="0.90" stroke="#FAFAF7" stroke-width="1.5" />
+  <polyline fill="none" stroke="#5E5544" stroke-width="0.85" stroke-opacity="0.72" points="132.4,156.3 135.4,157.3 146.4,157.3" />
+  <text x="149.4" y="160.3" class="sans halo-card" font-size="8.4" font-weight="600" text-anchor="start" fill="#2C2420">Zagklis (2014) · Membrane+Resin · 302</text>
+  <polyline fill="none" stroke="#5E5544" stroke-width="0.85" stroke-opacity="0.72" points="194.4,261.8 197.4,270.8 200.4,270.8" />
+  <text x="203.4" y="273.8" class="sans halo-card" font-size="8.4" font-weight="600" text-anchor="start" fill="#2C2420">Malheiro (2015) · Olive volatiles · 64</text>
+  <polyline fill="none" stroke="#5E5544" stroke-width="0.85" stroke-opacity="0.72" points="318.4,206.6 321.4,179.6 324.4,179.6" />
+  <text x="327.4" y="182.6" class="sans halo-card" font-size="8.4" font-weight="600" text-anchor="start" fill="#2C2420">Ioannou-Ttofa (2017) · Water Res. · 144</text>
+  <polyline fill="none" stroke="#5E5544" stroke-width="0.85" stroke-opacity="0.72" points="304.4,238.6 301.4,239.6 296.4,239.6" />
+  <text x="293.4" y="242.6" class="sans halo-card" font-size="8.4" font-weight="600" text-anchor="end" fill="#2C2420">Luvisi (2017) · Xylella phenolics · 90</text>
+  <polyline fill="none" stroke="#5E5544" stroke-width="0.85" stroke-opacity="0.72" points="566.4,217.9 569.4,200.9 574.4,200.9" />
+  <text x="577.4" y="203.9" class="sans halo-card" font-size="8.4" font-weight="600" text-anchor="start" fill="#2C2420">Mamdouh (2021) · YOLO B. oleae · 122</text>
+  <polyline fill="none" stroke="#5E5544" stroke-width="0.85" stroke-opacity="0.72" points="614.4,344.4 611.4,357.4 608.4,357.4" />
+  <text x="605.4" y="360.4" class="sans halo-card" font-size="8.4" font-weight="600" text-anchor="end" fill="#2C2420">Checchia (2022) · B. oleae deterrent · 19</text>
+  <polyline fill="none" stroke="#5E5544" stroke-width="0.85" stroke-opacity="0.72" points="738.4,328.5 735.4,307.5 730.4,307.5" />
+  <text x="727.4" y="310.5" class="sans halo-card" font-size="8.4" font-weight="600" text-anchor="end" fill="#2C2420">Greco (2024) · Pomace vs. Xylella · 24</text>
+  <text x="852" y="133" class="mono" font-size="8.7" font-weight="600" letter-spacing="0.8" fill="#3F6666">PRISMA SEED COMPOSITION (n = 21)</text>
+  <text x="852" y="152" class="sans" font-size="9.4" font-weight="700" fill="#2C2420">OMWW Phenolic Recovery</text>
+  <text x="1124" y="152" class="mono" font-size="8.8" font-weight="600" text-anchor="end" fill="#556B2F">n = 12 (11 OA)</text>
+  <rect x="852" y="158" width="272.0" height="10" rx="2" fill="#EAE3D4" />
+  <rect x="852" y="158" width="272.0" height="10" rx="2" fill="#556B2F" fill-opacity="0.30" stroke="#556B2F" stroke-width="1" />
+  <rect x="852" y="158" width="249.3" height="10" rx="2" fill="#556B2F" />
+  <text x="852" y="196" class="sans" font-size="9.4" font-weight="700" fill="#2C2420">Xylella Polyphenol Biocontrol</text>
+  <text x="1124" y="196" class="mono" font-size="8.8" font-weight="600" text-anchor="end" fill="#9A442E">n = 4 (3 OA)</text>
+  <rect x="852" y="202" width="272.0" height="10" rx="2" fill="#EAE3D4" />
+  <rect x="852" y="202" width="90.7" height="10" rx="2" fill="#9A442E" fill-opacity="0.30" stroke="#9A442E" stroke-width="1" />
+  <rect x="852" y="202" width="68.0" height="10" rx="2" fill="#9A442E" />
+  <text x="852" y="240" class="sans" font-size="9.4" font-weight="700" fill="#2C2420">Bactrocera Bioprotection &amp; AI</text>
+  <text x="1124" y="240" class="mono" font-size="8.8" font-weight="600" text-anchor="end" fill="#B68A35">n = 5 (5 OA)</text>
+  <rect x="852" y="246" width="272.0" height="10" rx="2" fill="#EAE3D4" />
+  <rect x="852" y="246" width="113.3" height="10" rx="2" fill="#B68A35" fill-opacity="0.30" stroke="#B68A35" stroke-width="1" />
+  <rect x="852" y="246" width="113.3" height="10" rx="2" fill="#B68A35" />
+  <circle cx="859" cy="285" r="5.2" fill="#2C2420" />
+  <text x="870" y="288" class="sans" font-size="8.6" fill="#5E5544">Solid = Open Access (19/21)</text>
+  <circle cx="1000" cy="285" r="5.2" fill="#FAFAF7" stroke="#2C2420" stroke-width="2" />
+  <text x="1011" y="288" class="sans" font-size="8.6" fill="#5E5544">Subscription (2/21)</text>
+  <rect x="852" y="306" width="272" height="82" rx="3" fill="#FAFAF7" stroke="#DDD5C5" />
+  <rect x="852" y="306" width="3.5" height="82" rx="1.5" fill="#556B2F" />
+  <text x="865" y="323" class="serif" font-size="10.4" font-weight="600" fill="#2F4723">Identified Circular Research Gap</text>
+  <text x="865" y="338" class="sans" font-size="8.4" fill="#5E5544">OMWW phenolic extraction is mature (n=12), yet</text>
+  <text x="865" y="351" class="sans" font-size="8.4" fill="#5E5544">direct assays vs. X. fastidiosa (n=4) &amp; B. oleae</text>
+  <text x="865" y="364" class="sans" font-size="8.4" fill="#5E5544">(n=5) remain sparse. Note: 2022–2024 articles</text>
+  <text x="865" y="377" class="sans" font-size="8.4" fill="#5E5544">naturally accrue fewer citations than 2014–2017.</text>
+  <line x1="36" y1="436" x2="1124" y2="436" stroke="#DDD5C5" stroke-width="1" />
+  <text x="36" y="453" class="sans" font-size="8.9" fill="#7C7162">All 21/21 DOI records plotted individually via horizontal beeswarm dodge (≤0.35 yr). Lab columns stay PENDING_FULLTEXT_EXTRACTION until double-verified.</text>
+  <text x="1124" y="453" class="mono" font-size="8.2" text-anchor="end" fill="#7C7162">AEGEAN OLIVE OPEN SCIENCE · v2.0</text>
+</svg>

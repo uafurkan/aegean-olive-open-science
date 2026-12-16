@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "Aegean Olive Open Science: Reproducible Bactrocera oleae / Xylella fastidiosa Bioclimatic Modeling and OMWW Phenolic Valorization Meta-Dataset"
+message: "If you use this software or open dataset, please cite it using these metadata."
+type: software
+authors:
+  - family-names: "Hulako"
+    given-names: "Furkan"
+repository-code: "https://github.com/uafurkan/aegean-olive-open-science"
+url: "https://uafurkan.github.io/aegean-olive-open-science/"
+license: MIT
+keywords:
+  - Bactrocera oleae
+  - Xylella fastidiosa
+  - olive mill wastewater
+  - phenolic recovery
+  - ERA5-Land
+  - degree-day modeling
+  - open science
+  - Mediterranean agriculture
+version: "2.0.0"
+date-released: "2026-12-16"

@@ -1,0 +1,13 @@
+{
+  "generated_utc": "2026-12-15T21:15:39.865926+00:00",
+  "source": "OpenAlex REST API (CC0)",
+  "total_verified_records": 21,
+  "tracks": {
+    "omww_phenolic_recovery": 12,
+    "omww_xylella_biocontrol": 4,
+    "omww_bactrocera_biocontrol": 5
+  },
+  "open_access_count": 19,
+  "csv_file": "omww_meta_seed_verified.csv",
+  "csv_sha256": "490aad861b591a82f4043474d34162d994eaf3b4c44da15cc524d80f6691ccbe"
+}
